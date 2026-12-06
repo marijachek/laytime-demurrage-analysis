@@ -1,0 +1,19 @@
+call_id,completion_date,vessel,port,country,operation,charterer,cargo,quantity_mt,rate_mt_day,terms,laytime_allowed_hrs,time_counted_hrs,demurrage_rate_usd,despatch_rate_usd,result_type,hours_over_under,amount_usd,net_to_owners_usd
+1,2026-03-25,MV Adriatic Dawn,Paranaguá,Brazil,Discharge,Talmora Commodities SA,Urea,50000,4000,SHEX,300.0,466.5,20000,10000.0,Demurrage,166.5,138750.0,138750.0
+2,2025-11-14,MV Sardinian Wave,Paranaguá,Brazil,Discharge,Varnholt Fertilisers AS,Potash,45000,5000,SHEX,216.0,318,18000,9000.0,Demurrage,102.0,76500.0,76500.0
+3,2026-06-08,MV Ionian Star,Paranaguá,Brazil,Discharge,Talmora Commodities SA,Urea,38500,3500,SHEX,264.0,351,17500,8750.0,Demurrage,87.0,63437.5,63437.5
+4,2025-09-22,MV Etruscan Bay,Alexandria,Egypt,Discharge,Corvara Grain Trading,Wheat,55000,5500,FHEX,240.0,352,16500,8250.0,Demurrage,112.0,77000.0,77000.0
+5,2026-02-10,MV Sicilian Coast,Alexandria,Egypt,Discharge,Corvara Grain Trading,Wheat,60000,6000,FHEX,240.0,318,17000,8500.0,Demurrage,78.0,55250.0,55250.0
+6,2026-07-30,MV Ligurian Spirit,Alexandria,Egypt,Discharge,Talmora Commodities SA,Corn,52000,6500,FHEX,192.0,240,16000,8000.0,Demurrage,48.0,32000.0,32000.0
+7,2025-10-05,MV Ionian Star,Santos,Brazil,Load,Valdena Agro SA,Raw sugar,50000,10000,SHINC,120.0,99,18000,9000.0,Despatch,-21.0,7875.0,-7875.0
+8,2026-04-18,MV Adriatic Dawn,Santos,Brazil,Discharge,Varnholt Fertilisers AS,Potash,55000,6000,SHEX,220.0,241,20000,10000.0,Demurrage,21.0,17500.0,17500.0
+9,2025-08-12,MV Etruscan Bay,Rouen,France,Load,Corvara Grain Trading,Wheat,54000,12000,SHEX,108.0,86,16500,8250.0,Despatch,-22.0,7562.5,-7562.5
+10,2026-01-20,MV Sicilian Coast,Rouen,France,Load,Corvara Grain Trading,Wheat,60000,12000,SHEX,120.0,131,17000,8500.0,Demurrage,11.0,7791.67,7791.67
+11,2026-09-03,MV Sardinian Wave,Rouen,France,Load,Corvara Grain Trading,Barley,48000,12000,SHEX,96.0,78,18000,9000.0,Despatch,-18.0,6750.0,-6750.0
+12,2025-07-15,MV Ligurian Spirit,Constanța,Romania,Load,Corvara Grain Trading,Wheat,65000,10000,SHINC,156.0,170,16000,8000.0,Demurrage,14.0,9333.33,9333.33
+13,2026-05-27,MV Ionian Star,Constanța,Romania,Load,Esteral Feed Srl,Corn,50000,10000,SHINC,120.0,112,17500,8750.0,Despatch,-8.0,2916.67,-2916.67
+14,2026-08-19,MV Etruscan Bay,Constanța,Romania,Load,Corvara Grain Trading,Wheat,55000,11000,SHINC,120.0,138,16500,8250.0,Demurrage,18.0,12375.0,12375.0
+15,2025-12-02,MV Adriatic Dawn,Ravenna,Italy,Discharge,Esteral Feed Srl,Soybean meal,45000,7500,SHEX,144.0,152,19000,9500.0,Demurrage,8.0,6333.33,6333.33
+16,2026-10-14,MV Ionian Star,Ravenna,Italy,Discharge,Esteral Feed Srl,Corn,50000,8000,SHEX,150.0,141,17500,8750.0,Despatch,-9.0,3281.25,-3281.25
+17,2025-10-28,MV Sardinian Wave,Damietta,Egypt,Discharge,Corvara Grain Trading,Wheat,50000,5000,FHEX,240.0,291,18000,9000.0,Demurrage,51.0,38250.0,38250.0
+18,2026-11-09,MV Sicilian Coast,Damietta,Egypt,Discharge,Talmora Commodities SA,Corn,48000,6000,FHEX,192.0,225,17000,8500.0,Demurrage,33.0,23375.0,23375.0
